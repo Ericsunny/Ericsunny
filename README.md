@@ -6,7 +6,7 @@
 
 ### 🔭 主项目
 
-- **[RK3568 MIPI 相机子系统 Bring-up](https://github.com/Ericsunny/rk3568-camera-driver)** — 双传感器(IMX415/OV8858)异构双摄(ISP+CIF)、按 datasheet 裸写 sensor 驱动(与厂商逐寄存器零差异)、V4L2→RGA→NPU 零拷贝(13.67MB/帧→0B)、修复 4 个内核缺陷、事件录像+RTSP 推流与可靠性工程;35 份文档全部实测记录,118+ commits
+- **[RK3568 MIPI 相机子系统 Bring-up](https://github.com/Ericsunny/rk3568-camera-driver)** — 双传感器(IMX415/OV8858)异构双摄(ISP+CIF)、按 datasheet 裸写 sensor 驱动(与厂商逐寄存器零差异)、V4L2→RGA→NPU 零拷贝(13.67MB/帧→0B)、修复 4 个内核缺陷、事件录像+RTSP 推流与可靠性工程;29 份技术文档全部实测记录,201 commits
 - **[i.MX6ULL 智能安防系统](https://github.com/Ericsunny/smarthome-imx6ull)** — 八类外设驱动(GPIO/I2C/SPI/PWM/中断)从零编写 + Qt 上位机,人脸识别考勤联动,整机演示验收
 
 ### 🛠 技术栈
