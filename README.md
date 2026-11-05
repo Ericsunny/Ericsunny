@@ -6,7 +6,7 @@
 
 ### 🔭 主项目
 
-- **[RK3568 MIPI 相机子系统 Bring-up](https://github.com/Ericsunny/rk3568-camera-driver)** — OV8858 V4L2 驱动与 bring-up、IMX415 ISP / OV8858 CIF 双摄、故障定位与事件录像。查看[启动 panic 原始日志](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/evidence/2026-10-27-上电调试/boot3-camera-in-panic.log)、[对焦前后图](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/evidence/m1/focus_3way.png)和[验证边界](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/docs/39-交接快照与任务队列.md)。历史零拷贝实验输入和输出均为 native;camd 的 --npu-native 仅输入 native、evrec 为拷贝路径。仓库 31 份 Markdown(30 份编号文档 + manifest)、200+ commits。
+- **[RK3568 MIPI 相机子系统 Bring-up](https://github.com/Ericsunny/rk3568-camera-driver)** — OV8858 V4L2 驱动与 bring-up、IMX415 ISP / OV8858 CIF 双摄、故障定位与事件录像。查看[启动 panic 原始日志](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/evidence/2026-10-27-上电调试/boot3-camera-in-panic.log)、[对焦前后图](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/evidence/m1/focus_3way.png)和[验证边界](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/docs/39-交接快照与任务队列.md)。历史零拷贝实验输入和输出均为 native;camd 的 --npu-native 仅输入 native、evrec 为拷贝路径。仓库文档与最新统计见主项目。
 - **[i.MX6ULL 智能安防系统](https://github.com/Ericsunny/smarthome-imx6ull)** — 八类外设驱动(GPIO/I2C/SPI/PWM/中断)从零编写 + Qt 上位机,人脸识别考勤联动,整机演示验收
 
 ### 🛠 技术栈
