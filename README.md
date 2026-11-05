@@ -2,7 +2,7 @@
 
 **嵌入式 Linux 驱动方向 · 研二在读 · 找 BSP/Camera 驱动实习(2026 秋 ~ 2027 春)**
 
-熟悉 Linux 内核驱动开发(V4L2/media/字符设备/平台驱动/设备树)、MIPI CSI-2 相机子系统 bring-up、用户态 C 与多线程编程;习惯用数据说话——每个结论都有对应的测量方法。
+熟悉 Linux 内核驱动开发(V4L2/media/字符设备/平台驱动/设备树)、MIPI CSI-2 相机子系统 bring-up、用户态 C 与多线程编程。
 
 ### 🔭 主项目
 
@@ -11,7 +11,7 @@
 
 ### 🛠 技术栈
 
-`C` `Linux Kernel Driver` `Device Tree` `V4L2/media controller` `MIPI CSI-2` `DMA-BUF` `Rockchip BSP` `Qt` `Git` `Python`
+`C` `Linux Kernel Driver` `Device Tree` `V4L2/media controller` `MIPI CSI-2` `DMA-BUF` `Rockchip BSP` `Qt` `Git` 
 
 ### 📮 联系
 
