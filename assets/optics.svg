@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 152" width="320" height="152" role="img" aria-labelledby="t">
+  <title id="t">Camera module, exploded view</title>
+  <style>
+    .ink{stroke:#39556b}.body{fill:#f8fbfd}.edge{fill:#d9e4eb}.metal{fill:#edf3f7}
+    .teal{stroke:#0d827e}.glass{fill:#d3efe9}.solid{fill:#218a86}.fine{stroke:#8299aa;stroke-width:.8}
+    @media (prefers-color-scheme:dark){
+      .ink{stroke:#adc4d4}.body{fill:#131e28}.edge{fill:#304451}.metal{fill:#223240}
+      .teal{stroke:#58c7ba}.glass{fill:#194945}.solid{fill:#41ad9f}.fine{stroke:#8097ab}
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r=".8" fill="#7d98ab" opacity=".38"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".26" stop-color="white"/>
+      <stop offset=".8" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edges"><rect width="320" height="152" fill="url(#fade)"/></mask>
+    <g id="pad">
+      <circle r="5.5" class="metal"/><circle r="2.5" class="body"/>
+    </g>
+    <g id="pins">
+      <path d="M-18 0v5m6-5v5m6-5v5m6-5v5m6-5v5m6-5v5m6-5v5"/>
+    </g>
+  </defs>
+  <rect width="320" height="152" fill="url(#grid)" mask="url(#edges)"/>
+  <g transform="translate(160 77) rotate(-10)" fill="none" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" class="ink">
+    <path class="fine" d="M-154 0h308" stroke-dasharray="6 4 1 4"/>
+    <path d="M-105 -39H82M-105 39H82" class="fine" stroke-dasharray="3 5" opacity=".66"/>
+    <!-- Carrier board and connector -->
+    <g transform="translate(92 0) matrix(.58 .16 0 .96 0 0)" stroke-width="1.6">
+      <rect x="-44" y="-51" width="100" height="100" rx="6" class="edge"/>
+      <rect x="-50" y="-50" width="100" height="100" rx="6" class="body"/>
+      <g class="teal" stroke-width="1.1">
+        <path d="M-13-18v-13l-7-7v-6m14 26v-16l-5-5v-5M4-19v-13l6-6v-6m2 26v-11l7-7v-8M-17 17v9l-8 8v8M-9 20v12l-6 6v6M15 19v9l10 10v6M9 20v12l6 6v6"/>
+        <path d="M15-14h11l5-5h7M15-7h13l4-4h6M15 0h23M15 7h13l4 4h6M15 14h11l5 5h7"/>
+      </g>
+      <use href="#pad" x="-38" y="-38"/><use href="#pad" x="38" y="-38"/>
+      <use href="#pad" x="-38" y="38"/><use href="#pad" x="38" y="38"/>
+      <rect x="35" y="-24" width="10" height="48" rx="2" class="edge"/>
+      <path d="M39-19v38M42-19v38" class="fine"/>
+      <rect x="-24" y="-24" width="48" height="48" rx="3" class="metal"/>
+      <rect x="-17" y="-17" width="34" height="34" rx="2" class="edge"/>
+      <path d="M-10 0h20M0-10v20" class="fine"/>
+    </g>
+    <!-- Image sensor -->
+    <g transform="translate(35 0) matrix(.6 .16 0 .96 0 0)" stroke-width="1.65">
+      <rect x="-23" y="-32" width="60" height="62" rx="4" class="edge"/>
+      <rect x="-30" y="-31" width="60" height="62" rx="4" class="body"/>
+      <g class="fine" stroke-width="1.35">
+        <use href="#pins" y="24"/><use href="#pins" y="24" transform="rotate(90)"/>
+        <use href="#pins" y="24" transform="rotate(180)"/><use href="#pins" y="24" transform="rotate(270)"/>
+      </g>
+      <rect x="-22" y="-22" width="44" height="44" rx="2" class="metal"/>
+      <rect x="-18" y="-14" width="36" height="28" rx="1" class="teal glass"/>
+      <path d="M-13 3l10-11M-11 8L3-8" class="teal" stroke-width="1.25" opacity=".65"/>
+    </g>
+    <!-- Optical filter -->
+    <ellipse cx="-6" rx="14" ry="26" class="teal metal"/>
+    <ellipse cx="-9" rx="14" ry="26" class="teal glass"/>
+    <ellipse cx="-9" rx="11" ry="21" class="teal" stroke-width=".85"/>
+    <path d="M-15-1l8-10m-8 17L-3-9" class="teal" opacity=".55"/>
+    <!-- Lens barrel -->
+    <path class="edge" d="M-79-33h29a18 33 0 0 1 0 66h-29z"/>
+    <path class="body" d="M-87-37h26a20 37 0 0 1 0 74h-26z"/>
+    <path class="fine" d="M-66-37a20 37 0 0 1 0 74M-70-37a20 37 0 0 1 0 74M-74-37a20 37 0 0 1 0 74"/>
+    <path class="teal glass" d="M-91-38h10a21 38 0 0 1 0 76h-10z"/>
+    <path class="metal" d="M-106-41h17a22 41 0 0 1 0 82h-17z"/>
+    <path class="fine" d="M-94-41a22 41 0 0 1 0 82M-99-41a22 41 0 0 1 0 82"/>
+    <ellipse cx="-106" rx="22" ry="41" class="body"/>
+    <ellipse cx="-106" rx="18.5" ry="35" class="edge"/>
+    <ellipse cx="-107" rx="16" ry="30" class="metal"/>
+    <ellipse cx="-107" rx="12.5" ry="24" class="teal glass"/>
+    <ellipse cx="-105" rx="8.5" ry="17" class="teal"/>
+    <ellipse cx="-104" rx="5" ry="10" class="solid" stroke="none"/>
+    <path d="M-115 1q0-13 6-18" class="teal" stroke-width="1.2"/>
+    <path d="M-152 0h24m96 0h9M8 0h9m40 0h6m62 0h27" class="teal" stroke-dasharray="3 4" stroke-width=".85"/>
+  </g>
+</svg>

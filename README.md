@@ -1,18 +1,23 @@
-## 你好,我是 Ericsunny 👋
+<img align="right" width="32%" src="./assets/optics.svg" alt="相机镜头、滤光片与图像传感器分解示意图">
 
-**嵌入式 Linux 驱动方向 · 研二在读 · 找 BSP/Camera 驱动实习(2026 秋 ~ 2027 春)**
+# Ericsunny
 
-熟悉 Linux 内核驱动开发(V4L2/media/字符设备/平台驱动/设备树)、MIPI CSI-2 相机子系统 bring-up、用户态 C 与多线程编程。
+**嵌入式 Linux 驱动开发 · BSP / Camera**
 
-### 🔭 主项目
+研二在读，寻找 2026 秋至 2027 春的实习机会。
 
-- **[RK3568 MIPI 相机子系统 Bring-up](https://github.com/Ericsunny/rk3568-camera-driver)** — OV8858 V4L2 驱动与 bring-up、IMX415 ISP / OV8858 CIF 双摄、故障定位与事件录像。查看[启动 panic 原始日志](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/evidence/2026-10-27-上电调试/boot3-camera-in-panic.log)、[对焦前后图](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/evidence/m1/focus_3way.png)和[验证边界](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/docs/39-交接快照与任务队列.md)。历史零拷贝实验输入和输出均为 native;camd 的 --npu-native 仅输入 native、evrec 为拷贝路径。仓库文档与最新统计见主项目。
-- **[i.MX6ULL 智能安防系统](https://github.com/Ericsunny/smarthome-imx6ull)** — 八类外设驱动(GPIO/I2C/SPI/PWM/中断)从零编写 + Qt 上位机,人脸识别考勤联动,整机演示验收
+### [RK3568 MIPI 相机驱动与事件录像](https://github.com/Ericsunny/rk3568-camera-driver)
 
-### 🛠 技术栈
+**OV8858**　用 C 编写 V4L2 传感器驱动，修复 `TRY_FMT` 意外改变采集分辨率的问题。
 
-`C` `Linux Kernel Driver` `Device Tree` `V4L2/media controller` `MIPI CSI-2` `DMA-BUF` `Rockchip BSP` `Qt` `Git` 
+**IMX415**　ISP 主路负责 1080p30 编码和 RTSP 预览，副路检测到人员后触发事件录像。
 
-### 📮 联系
+[驱动源码](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/driver/ov8858_sm/ov8858_sm.c) · [排障记录](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/docs/stability/kernel-issues.md) · [录像架构](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/docs/improvement/entrance-delivery.md) · [实板数据](https://github.com/Ericsunny/rk3568-camera-driver/blob/main/evidence/2026-12-12-entrance-delivery/README.md)
 
-邮箱见 GitHub 主页 · 简历与更多细节欢迎邮件索取
+### 其他项目
+
+**[EdgeScope](https://github.com/Ericsunny/EdgeScope)**　用 C++17 采集 Linux 进程和硬件指标，追踪视频帧延迟。
+
+**[i.MX6ULL 环境控制终端](https://github.com/Ericsunny/smarthome-imx6ull)**　分线程采集温湿度和光照，避免单个传感器超时拖慢其他采集。
+
+**[Embedded Linux Bench](https://github.com/Ericsunny/embedded-linux-bench)**　用 16 道工单和一项 GDB 实操评测大模型的排障能力。
